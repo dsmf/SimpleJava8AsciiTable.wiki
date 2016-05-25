@@ -12,8 +12,9 @@ A simple generic solution is the class TextTable in this repository. It can be u
 	final Collection<SumSheetEntry> data = ...
 	 
 	final ArrayList<Col<SumSheetEntry>> cols = new ArrayList<>();
-	 
-	// defining column: heading,          attribute extractor                                                  and column orientation
+
+	// defining columns:	
+	//                   heading,          attribute extractor                                                 and column orientation
 	cols.add(new Col<>("Description",     SumSheetEntry::getDescription,                                      Col.Orientation.LEFT));
 	cols.add(new Col<>("Material No",     SumSheetEntry::getMaterialNo,                                       Col.Orientation.RIGHT));
 	cols.add(new Col<>("Spare Code",      SumSheetEntry::getSpareCode,                                        Col.Orientation.RIGHT));
