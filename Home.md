@@ -24,7 +24,7 @@ A simple generic solution is the class TextTable in this repository. It can be u
 	 
 	// output via LOG.debug
 	new TextTable<SumSheetEntry>(cols).print(data, s -> LOG.debug(s));
-        // or to stdout
+	// or to stdout
 	new TextTable<SumSheetEntry>(cols).print(data, s -> System.out.println(s));
 	 
 	
