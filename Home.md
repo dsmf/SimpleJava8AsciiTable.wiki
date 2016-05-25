@@ -8,8 +8,8 @@ Problem: Logging tabluar data e.g.:
 
 A simple generic solution is the class TextTable in this repository. It can be used as follows:
 
-	// Eine Collection mit Pojos (in meinem Fall SumSheetEntry)
-	final Collection<SumSheetEntry> data = ...
+	// collection of simple java classes (in this case a collection of SumSheetEntry classes)
+	final Collection<SumSheetEntry> data = ... // add some data here
 	 
 	final ArrayList<Col<SumSheetEntry>> cols = new ArrayList<>();
 
