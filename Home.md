@@ -13,8 +13,10 @@ A simple generic solution is the class TextTable in this repository. It can be u
 	 
 	final ArrayList<Col<SumSheetEntry>> cols = new ArrayList<>();
 
+	// -------------------------------------------------------------------------------------------------------------------------------
 	// defining columns:	
-	//                   heading,          attribute extractor                                                 and column orientation
+	//                  heading,          attribute extractor                                                 and column orientation
+	// -------------------------------------------------------------------------------------------------------------------------------
 	cols.add(new Col<>("Description",     SumSheetEntry::getDescription,                                      Col.Orientation.LEFT));
 	cols.add(new Col<>("Material No",     SumSheetEntry::getMaterialNo,                                       Col.Orientation.RIGHT));
 	cols.add(new Col<>("Spare Code",      SumSheetEntry::getSpareCode,                                        Col.Orientation.RIGHT));
@@ -22,10 +24,13 @@ A simple generic solution is the class TextTable in this repository. It can be u
 	cols.add(new Col<>("Unit",            SumSheetEntry::getUnit,                                             Col.Orientation.RIGHT));
 	cols.add(new Col<>("Unit Price",      r -> String.format("%.2f", r.getUnitPrice().doubleValue()),         Col.Orientation.RIGHT));
 	cols.add(new Col<>("Total Price",     r -> String.format("%.2f", r.getTotalPrice().doubleValue()),        Col.Orientation.RIGHT));
-	 
-	// output via LOG.debug
+
+	// -------------------------------------------------------------------------------------------------------------------------------
+	// output
+	// -------------------------------------------------------------------------------------------------------------------------------	 
+	// via LOG.debug
 	new TextTable<SumSheetEntry>(cols).print(data, s -> LOG.debug(s));
-	// or to stdout
+	// to stdout
 	new TextTable<SumSheetEntry>(cols).print(data, s -> System.out.println(s));
 	 
 	
