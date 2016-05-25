@@ -1,4 +1,4 @@
-Problem: Loggen von tabellarischen Daten auf die Konsole z.B. wie folgt:
+Problem: Logging tabluar data e.g.:
 
     Description       | Material No | Spare Code | Total Quantity | Unit | Unit Price | Total Price
     Foo Bar           |    20204065 |          V |           2,00 |   ST |       3,00 |        6,00
@@ -6,7 +6,7 @@ Problem: Loggen von tabellarischen Daten auf die Konsole z.B. wie folgt:
     Foo               |    20204066 |          E |           8,20 |    M |       4,00 |       32,80
     Bar               |    20204069 |          V |          12,00 |   ST |       2,00 |       24,00
 
-Und zwar soll die Lösung generisch sein z.B. so:
+A simple generic solution is the class TextTable in this repository. It can be used as follows:
 
 	// Eine Collection mit Pojos (in meinem Fall SumSheetEntry)
 	final Collection<SumSheetEntry> data = ...
